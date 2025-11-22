@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+body {
+  background: url(back.jpg);
+  }
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #099fff;
+  padding: 15px 20px;
+}
+
+.logo {
+  font-weight: bold;
+  color: black;
+}
+
+.menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+  display: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+.self {
+  background-color: aquamarine;
+  padding: 30px;
+  border-radius: 5px;
+  max-width: 1000px;
+  width: 90%;
+  margin: 40px auto;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.img-float {
+  float: right;
+  width: 180px;
+  height: 180px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background-color: #099fff;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    padding: 15px;
+    border-radius: 5px;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .self {
+    text-align: center;
+  }
+
+  .img-float {
+    float: none;
+    margin: 0 auto 20px;
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .self {
+    font-size: 14px;
+    padding: 20px;
+  }
+
+  .img-float {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+.cv-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #099fff;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.cv-btn:hover {
+  background: #066bb3;
+}
+
+.footer{
+  display: flex;
+  justify-content: center;
+  color: white;
+  background-color: #066bb3;
+  padding: 40px;
+  margin: 70px auto 0;
+  height: 5vh;
+}
+
+.container1{
+  display: flex;
+  justify-content: center;
+  background-color: aliceblue;
+  padding-block: 50px;
+  border-radius: 20px;
+  box-shadow: -5px -5px 20px red,
+  5px 5px 23px blue;
+
+}

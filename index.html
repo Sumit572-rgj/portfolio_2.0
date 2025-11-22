@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo"><img src="logo.png" width="70px" height="70px"></div>
+    <div class="menu-icon" id="menu-icon">&#8942;</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="touch.html">Get In Touch</a></li>
+      <li><a href="Sumit_CV.pdf" download>Download CV</a></li>
+    </ul>
+  </nav>
+
+  <div class="self">
+    <img src="sumit.jpg" alt="Profile pic" class="img-float">
+    <h1>Hi! <span id="typing"></span></h1>
+    <p>
+      Results-driven web developer with a strong focus on building real-world, feature-rich applications using modern frontend and backend technologies. My expertise lies in crafting modular, responsive layouts with Flexbox, Grid, semantic HTML, and clean CSS, while also architecting secure flows with Node.js...
+    </p>
+    <a href="Sumit_CV.pdf" download class="cv-btn">Download CV</a>
+  </div><div class="container1">
+  <h1><center>~`DARE TO DREAM BIG !`~</center></h1></div>
+  <div class="footer">
+  <footer>
+Copyright &copy;2025 All rights Reserved. ||  Sumit Chaurasiya
+  </footer>
+  <script>
+    const text = "I'm Sumit Chaurasiya";
+    let index = 0;
+    let isDeleting = false;
+
+    function typeEffect() {
+      const typingElement = document.getElementById("typing");
+
+      if (!isDeleting) {
+        typingElement.innerHTML = text.substring(0, index++);
+        if (index > text.length) {
+          isDeleting = true;
+          setTimeout(typeEffect, 1000);
+          return;
+        }
+      } else {
+        typingElement.innerHTML = text.substring(0, index--);
+        if (index < 0) {
+          isDeleting = false;
+        }
+      }
+      setTimeout(typeEffect, isDeleting ? 70 : 90);
+    }
+    typeEffect();
+    const menuIcon = document.getElementById("menu-icon");
+    const navLinks = document.getElementById("nav-links");
+
+    menuIcon.addEventListener("click", () => {
+      navLinks.classList.toggle("show");
+    });
+  </script>
+</body>
+</html>
